@@ -3,7 +3,7 @@
 ![Smartphone Market](https://img.freepik.com/free-vector/smartphone-shop-concept-illustration_114360-10821.jpg)
 
 ## Project Overview
-This project performs an exploratory data analysis (EDA) on a dataset of 217 smartphones from various brands. The analysis focuses on understanding market trends, price distributions, specifications correlations, and brand comparisons in the Indian smartphone market.
+This project performs an exploratory data analysis (EDA) on a dataset of  smartphones from various brands. The analysis focuses on understanding market trends, price distributions, specifications correlations, and brand comparisons in the Indian smartphone market.
 
 ## Dataset
 The dataset contains information about smartphones including:
